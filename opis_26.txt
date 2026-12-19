@@ -1,0 +1,9 @@
+Projekt 26
+Układ: wspornik, siła skupiona na wolnym końcu (w dół)
+Wymiary: L = 150 mm (x), B = 12 mm (y), H = 14 mm (z)
+Materiał: aluminium 6061 (E = 70000 MPa, ν = 0.33, granica plastyczności ok. 240 MPa)
+Obciążenie: F = 250 N
+Utwierdzenie: ściana x = 0
+Kolor: naprężenie zredukowane von Misesa σ_vm [MPa], zakres w legenda_26.png
+Plik odkształcony: przemieszczenia powiększone ×10
+Jednostki w plikach .ply: milimetry (w Blenderze skala 0.001)
